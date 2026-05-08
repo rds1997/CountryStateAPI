@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace CountryStateAPI.Business.Features.Auth.DTOs
 {
-    internal class LoginRequestDto
+    public class LoginRequestDto
     {
         public string Username { get; set; }
 

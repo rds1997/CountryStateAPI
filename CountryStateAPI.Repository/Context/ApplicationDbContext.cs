@@ -14,7 +14,6 @@ namespace CountryStateAPI.Repository.Context
             : base(options)
         {
         }
-
         public DbSet<Country> Countries { get; set; }
 
         public DbSet<State> States { get; set; }

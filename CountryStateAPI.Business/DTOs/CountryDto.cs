@@ -14,7 +14,6 @@ namespace CountryStateAPI.Business.DTOs
 
         public string Code { get; set; } = string.Empty;
 
-        public List<StateSummaryDto> States { get; set; }
-            = new();
+        public List<StateSummaryDto> States { get; set; }= new();
     }
 }
