@@ -1,0 +1,6 @@
+@CountryStateAPI.Controller_HostAddress = http://localhost:5286
+
+GET {{CountryStateAPI.Controller_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
